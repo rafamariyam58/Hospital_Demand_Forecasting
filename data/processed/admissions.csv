@@ -1,4 +1,1 @@
-mkdir -p data/raw
-git mv data/processed/admissions.csv data/raw/admissions.csv
-git commit -m "Move admissions data to raw directory"
-git push
+
