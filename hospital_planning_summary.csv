@@ -1,0 +1,17 @@
+hospital,variable,average_weekly_forecast,minimum_weekly_forecast,maximum_weekly_forecast,average_lower_80,average_upper_80,average_lower_95,average_upper_95
+Hospital A,adjusted_billing_revenue,248138.36,243511.84,253113.38,204747.91,291723.24,193637.07,303493.96
+Hospital A,admissions,128.1,123.73,133.03,111.19,145.27,105.48,150.7
+Hospital A,lab_tests,372.77,356.23,404.46,343.73,404.28,335.03,430.17
+Hospital A,opd_visits,643.09,611.96,682.34,615.41,690.56,603.42,697.0
+Hospital B,adjusted_billing_revenue,165441.85,152408.84,177350.23,139459.9,182289.59,114016.88,192216.19
+Hospital B,admissions,93.93,88.83,97.37,76.93,105.32,73.85,111.86
+Hospital B,lab_tests,268.83,258.62,280.14,243.8,292.55,231.89,311.52
+Hospital B,opd_visits,453.72,444.27,467.05,435.28,489.73,407.34,502.25
+Hospital C,adjusted_billing_revenue,114105.82,112698.55,115513.08,93338.55,143780.49,86754.3,150099.18
+Hospital C,admissions,56.3,53.94,59.02,44.15,62.5,35.94,73.78
+Hospital C,lab_tests,185.72,177.86,190.21,167.3,208.85,165.83,225.15
+Hospital C,opd_visits,298.64,292.22,311.81,280.48,324.71,272.87,333.97
+Hospital D,adjusted_billing_revenue,143399.69,137270.26,150130.81,112685.56,171242.19,106590.91,190006.38
+Hospital D,admissions,77.31,74.65,82.3,64.49,87.17,57.38,91.92
+Hospital D,lab_tests,232.32,229.28,236.51,207.34,253.51,196.47,267.58
+Hospital D,opd_visits,386.14,378.48,400.02,357.77,411.09,347.15,438.67

@@ -1,0 +1,113 @@
+hospital,variable,MAPE,Bias,model
+Hospital A,adjusted_billing_revenue,16.228761412457867,-29996.770961538467,Seasonal Naive
+Hospital A,admissions,12.033464830217262,-11.788461538461538,Seasonal Naive
+Hospital A,lab_tests,8.781747129091766,-31.26923076923077,Seasonal Naive
+Hospital A,opd_visits,9.7169977814329,-62.30769230769231,Seasonal Naive
+Hospital B,adjusted_billing_revenue,14.867430978324297,-6692.686923076921,Seasonal Naive
+Hospital B,admissions,13.94632289210483,-7.711538461538462,Seasonal Naive
+Hospital B,lab_tests,9.717326436278553,-25.96153846153846,Seasonal Naive
+Hospital B,opd_visits,10.688195275105903,-48.53846153846154,Seasonal Naive
+Hospital C,adjusted_billing_revenue,19.460982456250125,-12927.836346153848,Seasonal Naive
+Hospital C,admissions,16.831993656585258,-2.269230769230769,Seasonal Naive
+Hospital C,lab_tests,11.988927579092646,-20.826923076923077,Seasonal Naive
+Hospital C,opd_visits,10.798147061672564,-31.173076923076923,Seasonal Naive
+Hospital D,adjusted_billing_revenue,16.708483778335562,-12168.992884615382,Seasonal Naive
+Hospital D,admissions,14.835536915907188,-6.538461538461538,Seasonal Naive
+Hospital D,lab_tests,11.178535228427835,-22.28846153846154,Seasonal Naive
+Hospital D,opd_visits,10.826230609151777,-37.69230769230769,Seasonal Naive
+Hospital A,adjusted_billing_revenue,14.596161669301475,-5872.123409278299,ETS Seasonal
+Hospital A,admissions,9.649307637986631,-2.6169400968593832,ETS Seasonal
+Hospital A,lab_tests,5.504388224847598,-4.392649959564843,ETS Seasonal
+Hospital A,opd_visits,3.5469450133924205,-6.619908474441662,ETS Seasonal
+Hospital B,adjusted_billing_revenue,13.174899042182368,4228.060268723324,ETS Seasonal
+Hospital B,admissions,11.723130487232039,-0.0838194824241893,ETS Seasonal
+Hospital B,lab_tests,6.985422354785998,-4.952396050812831,ETS Seasonal
+Hospital B,opd_visits,4.549796280537863,-12.331248688662006,ETS Seasonal
+Hospital C,adjusted_billing_revenue,19.56478377377707,-4364.105690819896,ETS Seasonal
+Hospital C,admissions,14.712407858872503,-0.6733391028617259,ETS Seasonal
+Hospital C,lab_tests,7.293448428240355,-6.405682255868867,ETS Seasonal
+Hospital C,opd_visits,5.633026739724945,-8.737018909605704,ETS Seasonal
+Hospital D,adjusted_billing_revenue,14.776624621212916,2567.171416633908,ETS Seasonal
+Hospital D,admissions,12.226141565123596,-0.48654751911517213,ETS Seasonal
+Hospital D,lab_tests,7.656940052090332,-4.082331309365049,ETS Seasonal
+Hospital D,opd_visits,5.419728938711607,4.0805599292327805,ETS Seasonal
+Hospital A,adjusted_billing_revenue,14.066784665397957,3839.561027960131,ETS Non-Seasonal
+Hospital A,admissions,12.213208826248954,0.32845803215845193,ETS Non-Seasonal
+Hospital A,lab_tests,8.31135645119707,2.137708853611911,ETS Non-Seasonal
+Hospital A,opd_visits,8.017792006744054,17.24824461156546,ETS Non-Seasonal
+Hospital B,adjusted_billing_revenue,11.191365945077242,-250.12674192079177,ETS Non-Seasonal
+Hospital B,admissions,10.183909348604306,-0.515558015241501,ETS Non-Seasonal
+Hospital B,lab_tests,9.085012336544908,-0.6015952153798059,ETS Non-Seasonal
+Hospital B,opd_visits,5.801763769024937,3.539923014604589,ETS Non-Seasonal
+Hospital C,adjusted_billing_revenue,14.294810104392436,-4032.1148119135637,ETS Non-Seasonal
+Hospital C,admissions,15.010986775128796,2.458937823965569,ETS Non-Seasonal
+Hospital C,lab_tests,9.587277936029384,-3.1300335509405857,ETS Non-Seasonal
+Hospital C,opd_visits,8.576507755838772,2.7508515460526897,ETS Non-Seasonal
+Hospital D,adjusted_billing_revenue,13.928085519486599,1596.3328159084595,ETS Non-Seasonal
+Hospital D,admissions,10.730349956563554,-1.8690056004154505,ETS Non-Seasonal
+Hospital D,lab_tests,10.57409477104308,7.931069647725257,ETS Non-Seasonal
+Hospital D,opd_visits,6.596469695443183,6.609602563428963,ETS Non-Seasonal
+Hospital A,adjusted_billing_revenue,16.14421020708308,2370.2538694983677,SARIMA
+Hospital A,admissions,11.70887689961044,-1.105194171851996,SARIMA
+Hospital A,lab_tests,6.0906657409866565,-2.2275639435729295,SARIMA
+Hospital A,opd_visits,4.206513263583738,13.107764378923829,SARIMA
+Hospital B,adjusted_billing_revenue,14.826899777595957,4754.116261422012,SARIMA
+Hospital B,admissions,12.319325483371017,-2.0982222360318774,SARIMA
+Hospital B,lab_tests,7.326382088815066,0.47713082748805175,SARIMA
+Hospital B,opd_visits,4.61715147548415,2.8833206073479762,SARIMA
+Hospital C,adjusted_billing_revenue,21.787233440609555,160.26321160935885,SARIMA
+Hospital C,admissions,15.040606358266878,0.656412846375232,SARIMA
+Hospital C,lab_tests,9.198234900901708,-2.3249629250006425,SARIMA
+Hospital C,opd_visits,5.807932500911323,-3.0148563660839254,SARIMA
+Hospital D,adjusted_billing_revenue,16.65874915296216,3380.523685115513,SARIMA
+Hospital D,admissions,16.202400887463998,-4.871182213480184,SARIMA
+Hospital D,lab_tests,10.078830486859307,9.819003563102317,SARIMA
+Hospital D,opd_visits,5.812823762131034,6.816286198686805,SARIMA
+Hospital A,adjusted_billing_revenue,10.881377803695186,810.2149070123,Prophet
+Hospital A,admissions,8.205964172122721,0.5468712475201052,Prophet
+Hospital A,lab_tests,5.815330385995774,2.4531227125631783,Prophet
+Hospital A,opd_visits,3.9046334922031605,0.09867836322095513,Prophet
+Hospital B,adjusted_billing_revenue,11.865416720276844,9783.659644040325,Prophet
+Hospital B,admissions,10.162268355639684,2.41605602364396,Prophet
+Hospital B,lab_tests,6.194604822111823,-0.4861976100921771,Prophet
+Hospital B,opd_visits,3.947233857179633,-6.104102751949782,Prophet
+Hospital C,adjusted_billing_revenue,14.424302511515863,-3457.6628028411974,Prophet
+Hospital C,admissions,12.882367722871026,1.7874180921274088,Prophet
+Hospital C,lab_tests,7.224463238648474,-3.800921181254935,Prophet
+Hospital C,opd_visits,4.918704879464938,-3.754148308812062,Prophet
+Hospital D,adjusted_billing_revenue,12.673110736910454,-991.0010947547455,Prophet
+Hospital D,admissions,9.91094404153196,0.6751567090827902,Prophet
+Hospital D,lab_tests,7.021692792553168,2.2028166652833496,Prophet
+Hospital D,opd_visits,5.007585235296086,1.0367133187001327,Prophet
+Hospital A,adjusted_billing_revenue,12.733465622482155,3015.170449782062,Prophet Non-Seasonal
+Hospital A,admissions,10.175314407788818,1.5692658683238092,Prophet Non-Seasonal
+Hospital A,lab_tests,10.226094571221378,1.3609482078167792,Prophet Non-Seasonal
+Hospital A,opd_visits,9.62392497544461,0.91519553787884,Prophet Non-Seasonal
+Hospital B,adjusted_billing_revenue,13.623657302425341,10243.956093938184,Prophet Non-Seasonal
+Hospital B,admissions,10.575952166765122,2.2305721132396323,Prophet Non-Seasonal
+Hospital B,lab_tests,11.824269423477675,3.453206622986996,Prophet Non-Seasonal
+Hospital B,opd_visits,8.180950773817836,-3.2112349441659953,Prophet Non-Seasonal
+Hospital C,adjusted_billing_revenue,13.87817969521772,-3246.478634903127,Prophet Non-Seasonal
+Hospital C,admissions,15.680471222194566,1.560672374467624,Prophet Non-Seasonal
+Hospital C,lab_tests,9.404036529505559,-2.161064999842218,Prophet Non-Seasonal
+Hospital C,opd_visits,8.705138327494526,-0.5636656372076422,Prophet Non-Seasonal
+Hospital D,adjusted_billing_revenue,13.617771651122924,542.8460879808489,Prophet Non-Seasonal
+Hospital D,admissions,11.416235358914356,1.6257552559537087,Prophet Non-Seasonal
+Hospital D,lab_tests,9.231594472347947,2.326220732886431,Prophet Non-Seasonal
+Hospital D,opd_visits,7.444589532824493,3.6312023808036975,Prophet Non-Seasonal
+Hospital A,adjusted_billing_revenue,12.797601368112005,-9826.332952997871,Random Forest
+Hospital A,admissions,10.528680698356323,-3.0931065995970006,Random Forest
+Hospital A,lab_tests,8.160411177282342,-4.15024635229442,Random Forest
+Hospital A,opd_visits,4.756833869827762,-10.139370442947474,Random Forest
+Hospital B,adjusted_billing_revenue,10.526822411475406,5235.61081109792,Random Forest
+Hospital B,admissions,10.8777283801482,-3.2954322190870635,Random Forest
+Hospital B,lab_tests,7.349971110322794,-13.898316019053038,Random Forest
+Hospital B,opd_visits,4.113027819039037,-4.185340312109508,Random Forest
+Hospital C,adjusted_billing_revenue,15.377213460677714,-9704.129557042315,Random Forest
+Hospital C,admissions,14.979406558199585,-0.607231172495599,Random Forest
+Hospital C,lab_tests,8.562388394939015,-3.0234001689193892,Random Forest
+Hospital C,opd_visits,10.178322954710259,0.33892750269674604,Random Forest
+Hospital D,adjusted_billing_revenue,13.281065079740825,-2732.6616455668486,Random Forest
+Hospital D,admissions,10.436778369701576,-2.499187940230445,Random Forest
+Hospital D,lab_tests,7.647871611279797,-1.6950181602585526,Random Forest
+Hospital D,opd_visits,7.207095555792126,-4.911851216269417,Random Forest
